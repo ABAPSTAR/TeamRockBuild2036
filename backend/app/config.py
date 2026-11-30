@@ -17,8 +17,11 @@ if _env_file.exists():
 
 def _database_url() -> str:
     url = os.getenv("DATABASE_URL") or f"sqlite:///{BASE_DIR / 'gst_copilot.db'}"
+    # SQLAlchemy 2.1 defaults "postgresql://" to psycopg3; we ship psycopg2-binary
     if url.startswith("postgres://"):  # Render / Heroku style
-        url = url.replace("postgres://", "postgresql://", 1)
+        url = url.replace("postgres://", "postgresql+psycopg2://", 1)
+    elif url.startswith("postgresql://"):
+        url = url.replace("postgresql://", "postgresql+psycopg2://", 1)
     return url
 
 
