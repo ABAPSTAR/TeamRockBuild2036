@@ -1,0 +1,127 @@
+{
+  "trained_on": "synthetic",
+  "n_train": 9000,
+  "n_test": 3000,
+  "accuracy": 1.0,
+  "per_class_f1": {
+    "matched": 1.0,
+    "gstin_mismatch": 1.0,
+    "period_difference": 1.0,
+    "rate_error": 1.0,
+    "amount_mismatch": 1.0,
+    "invoice_no_typo": 1.0,
+    "tax_type_mismatch": 1.0,
+    "not_filed": 1.0
+  },
+  "labels": [
+    "matched",
+    "gstin_mismatch",
+    "period_difference",
+    "rate_error",
+    "amount_mismatch",
+    "invoice_no_typo",
+    "tax_type_mismatch",
+    "not_filed"
+  ],
+  "confusion_matrix": [
+    [
+      375,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      375,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      375,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      375,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      375,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      375,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      375,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      375
+    ]
+  ],
+  "sklearn_version": "1.9.1",
+  "feature_importance": {
+    "has_candidate": 0.0274,
+    "gstin_exact": 0.0779,
+    "gstin_sim": 0.0845,
+    "same_pan": 0.0134,
+    "inv_exact_norm": 0.0769,
+    "inv_sim": 0.0904,
+    "date_diff_days": 0.0068,
+    "period_gap_months": 0.1225,
+    "taxable_diff_pct": 0.0939,
+    "tax_diff_pct": 0.1237,
+    "book_rate": 0.0013,
+    "cand_rate": 0.0301,
+    "rate_diff": 0.101,
+    "name_sim": 0.0229,
+    "same_tax_type": 0.1273
+  },
+  "seconds": 1.4
+}

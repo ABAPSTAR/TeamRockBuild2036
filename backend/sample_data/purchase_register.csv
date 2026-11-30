@@ -1,0 +1,61 @@
+GSTIN,Supplier Name,Invoice Number,Invoice Date,Taxable Value,CGST,SGST,IGST,Invoice Value,Supplier Email
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0001,2025-04-16,11394.03,1025.46,1025.46,0.0,13444.95,accounts@kaveriindustrialsupplies.example
+24YKZCO7833P1Z2,Shree Balaji Logistics,SBL/25-26/0001,2025-05-26,60204.22,0.0,0.0,3010.21,63214.43,accounts@shreebalajilogistics.example
+07KKMKE9416D1Z8,Patel Office Solutions,POS/25-26/0001,2025-06-06,27759.71,0.0,0.0,1387.99,29147.7,accounts@patelofficesolutions.example
+07YDEGG4520N1ZG,Rajdhani Hardware,RH/25-26/0001,2025-04-01,21769.47,0.0,0.0,2612.34,24381.81,accounts@rajdhanihardware.example
+23WHDDI8156L1Z9,Malwa Plastics,MP/25-26/0001,2025-04-09,16369.74,982.18,982.18,0.0,18334.1,accounts@malwaplastics.example
+23WHDDI8156L1Z9,Malwa Plastics,MP/25-26/0000,2025-06-05,223967.68,31355.48,31355.48,0.0,286678.64,accounts@malwaplastics.example
+23WHDDI8156L1Z9,Malwa Plastics,MP/25-26/0003,2025-06-02,13893.29,347.33,347.33,0.0,14587.95,accounts@malwaplastics.example
+23XMEKH1457L1ZS,Indore Print House,IPH/25-26/0001,2025-05-11,33659.29,841.48,841.48,0.0,35342.25,accounts@indoreprinthouse.example
+23KRAME1071H1ZD,Apex Fasteners,AF/25-26/0001,2025-06-17,38768.79,2326.13,2326.13,0.0,43421.05,accounts@apexfasteners.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0002,2025-05-15,66728.08,1668.2,1668.2,0.0,70064.48,accounts@kaveriindustrialsupplies.example
+23OBOYQ5050H1ZP,Annapurna Packaging,AP/25-26/0001,2025-04-09,74979.33,6748.14,6748.14,0.0,88475.61,accounts@annapurnapackaging.example
+23LVYMR0769O1ZD,Vindhya Electricals,VE/25-26/0001,2025-04-23,73857.59,4431.46,4431.46,0.0,82720.51,accounts@vindhyaelectricals.example
+24YKZCO7833P1Z2,Shree Balaji Logistics,SBL/25-26/0002,2025-06-15,13452.87,0.0,0.0,2421.52,15874.39,accounts@shreebalajilogistics.example
+07YDEGG4520N1ZG,Rajdhani Hardware,RH/25-26/0002,2025-05-25,15032.28,0.0,0.0,1803.87,16836.15,accounts@rajdhanihardware.example
+23WHDDI8156L1Z9,Malwa Plastics,MP/25-26/0004,2025-06-11,26545.99,3716.44,3716.44,0.0,33978.87,accounts@malwaplastics.example
+33UCHMI4605F1ZO,Narmada Chemicals,NC/25-26/0001,2025-04-09,60371.41,0.0,0.0,7244.57,67615.98,accounts@narmadachemicals.example
+33UCHMI4605F1ZO,Narmada Chemicals,NC/25-26/0002,2025-04-06,44196.12,0.0,0.0,5303.53,49499.65,accounts@narmadachemicals.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0003,2025-05-12,18982.91,1138.97,1138.97,0.0,21260.85,accounts@kaveriindustrialsupplies.example
+23XMEKH1457L1ZS,Indore Print House,IPH/25-26/0002,2025-04-15,40024.28,5603.4,5603.4,0.0,51231.08,accounts@indoreprinthouse.example
+33UCHMI4605F1ZO,Narmada Chemicals,NC/25-26/0003,2025-05-12,8535.03,0.0,0.0,1024.2,9559.23,accounts@narmadachemicals.example
+33UCHMI4605F1ZO,Narmada Chemicals,NC/25-26/0004,2025-06-22,32428.52,0.0,0.0,9079.99,41508.51,accounts@narmadachemicals.example
+23DQBNJ0504C1ZW,Sharma Steel Traders,SST/25-26/0001,2025-04-09,33714.73,4720.06,4720.06,0.0,43154.85,accounts@sharmasteeltraders.example
+33UCHMI4605F1ZO,Narmada Chemicals,NC/25-26/0005,2025-05-03,21308.2,0.0,0.0,3835.48,25143.68,accounts@narmadachemicals.example
+23DQBNJ0504C1ZW,Sharma Steel Traders,SST/25-26/0002,2025-04-10,9597.46,1343.64,1343.64,0.0,12284.74,accounts@sharmasteeltraders.example
+33UCHMI4605F1ZO,Narmada Chemicals,NC/25-26/0006,2025-06-23,45192.29,0.0,0.0,5423.07,50615.36,accounts@narmadachemicals.example
+23WHDDI8156L1Z9,Malwa Plastics,MP/25-26/0005,2025-04-27,15154.65,909.28,909.28,0.0,16973.21,accounts@malwaplastics.example
+23XMEKH1457L1ZS,Indore Print House,IPH/25-26/0003,2025-06-19,11278.33,281.96,281.96,0.0,11842.25,accounts@indoreprinthouse.example
+23DQBNJ0504C1ZW,Sharma Steel Traders,SST/25-26/0003,2025-06-02,113336.55,15867.12,15867.12,0.0,145070.79,accounts@sharmasteeltraders.example
+23DQBNJ0504C1ZW,Sharma Steel Traders,SST/25-26/0004,2025-06-17,33810.2,845.25,845.25,0.0,35500.7,accounts@sharmasteeltraders.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0004,2025-05-28,11074.61,1550.45,1550.45,0.0,14175.51,accounts@kaveriindustrialsupplies.example
+23LVYMR0769O1ZD,Vindhya Electricals,VE/25-26/0002,2025-04-20,25732.82,1543.97,1543.97,0.0,28820.76,accounts@vindhyaelectricals.example
+23WHDDI8156L1Z9,Malwa Plastics,MP/25-26/0006,2025-06-16,12228.84,733.73,733.73,0.0,13696.3,accounts@malwaplastics.example
+07KKMKE9416D1Z8,Patel Office Solutions,POS/25-26/0002,2025-04-18,38089.38,0.0,0.0,10665.03,48754.41,accounts@patelofficesolutions.example
+23XMEKH1457L1ZS,Indore Print House,IPH/25-26/0004,2025-05-07,134965.68,12146.91,12146.91,0.0,159259.5,accounts@indoreprinthouse.example
+07KKMKE9416D1Z8,Patel Office Solutions,POS/25-26/0003,2025-06-27,79716.17,0.0,0.0,9565.94,89282.11,accounts@patelofficesolutions.example
+23KRAME1071H1ZD,Apex Fasteners,AF/25-26/0002,2025-06-15,29897.48,4185.65,4185.65,0.0,38268.78,accounts@apexfasteners.example
+33UCHMI4605F1ZO,Narmada Chemicals,NC/25-26/0007,2025-05-04,66224.82,0.0,0.0,18542.95,84767.77,accounts@narmadachemicals.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0005,2025-05-28,21657.55,3032.06,3032.06,0.0,27721.67,accounts@kaveriindustrialsupplies.example
+23OBOYQ5050H1ZP,Annapurna Packaging,AP/25-26/0002,2025-04-09,24933.91,2244.05,2244.05,0.0,29422.01,accounts@annapurnapackaging.example
+23LVYMR0769O1ZD,Vindhya Electricals,VE/25-26/0003,2025-05-01,37082.23,3337.4,3337.4,0.0,43757.03,accounts@vindhyaelectricals.example
+23OBOYQ5050H1ZP,Annapurna Packaging,AP/25-26/0003,2025-05-02,26722.07,2404.99,2404.99,0.0,31532.05,accounts@annapurnapackaging.example
+23KRAME1071H1ZD,Apex Fasteners,AF/25-26/0003,2025-06-24,30242.26,2721.8,2721.8,0.0,35685.86,accounts@apexfasteners.example
+23PIDWY6748V1Z8,Sunrise Lubricants,SL/52-26/0001,2025-05-18,12376.83,1113.91,1113.91,0.0,14604.65,accounts@sunriselubricants.example
+23OBOYQ5050H1ZP,Annapurna Packaging,AP/25-26/0004,2025-05-14,36105.9,3249.53,3249.53,0.0,42604.96,accounts@annapurnapackaging.example
+23WHDDI8156L1Z9,Malwa Plastics,MP/25-26/0007,2025-05-09,27764.86,1665.89,1665.89,0.0,31096.64,accounts@malwaplastics.example
+07KKMKE9416D1Z8,Patel Office Solutions,POS/25-26/0004,2025-05-09,91782.88,0.0,0.0,11013.95,102796.83,accounts@patelofficesolutions.example
+23DQBNJ0504C1ZW,Sharma Steel Traders,SST/25-26/0005,2025-04-22,36072.12,3246.49,3246.49,0.0,42565.1,accounts@sharmasteeltraders.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0006,2025-05-28,21956.24,3073.87,3073.87,0.0,28103.98,accounts@kaveriindustrialsupplies.example
+23KRAME1071H1ZD,Apex Fasteners,AF/25-26/0004,2025-05-27,149819.66,3745.49,3745.49,0.0,157310.64,accounts@apexfasteners.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0007,2025-06-23,11881.79,297.04,297.04,0.0,12475.87,accounts@kaveriindustrialsupplies.example
+23DQBNJ0504C1ZW,Sharma Steel Traders,SST/25-26/0006,2025-04-21,40591.29,3653.22,3653.22,0.0,47897.73,accounts@sharmasteeltraders.example
+23XMEKH1457L1ZS,Indore Print House,IPH/25-26/0005,2025-04-18,6234.49,155.86,155.86,0.0,6546.21,accounts@indoreprinthouse.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0008,2025-06-21,39134.48,5478.83,5478.83,0.0,50092.14,accounts@kaveriindustrialsupplies.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0009,2025-04-01,23587.56,3302.26,3302.26,0.0,30192.08,accounts@kaveriindustrialsupplies.example
+07KKMKE9416D1Z8,Patel Office Solutions,POS/25-26/0005,2025-04-15,36014.91,0.0,0.0,4321.79,40336.7,accounts@patelofficesolutions.example
+23SOQMN7493H1Z0,Kaveri Industrial Supplies,KIS/25-26/0010,2025-04-16,7304.04,438.24,438.24,0.0,8180.52,accounts@kaveriindustrialsupplies.example
+23DQBNJ0504C1ZW,Sharma Steel Traders,SST/25-26/0007,2025-06-04,11855.65,1067.01,1067.01,0.0,13989.67,accounts@sharmasteeltraders.example
+23OBOYQ5050H1ZP,Annapurna Packaging,AP/25-26/0005,2025-06-17,98072.59,5884.36,5884.36,0.0,109841.31,accounts@annapurnapackaging.example
+07KKMKE9416D1Z8,Patel Office Solutions,POS/25-26/0006,2025-05-11,33770.51,0.0,0.0,9455.74,43226.25,accounts@patelofficesolutions.example
+23KRAME1071H1ZD,Apex Fasteners,AF/25-26/0005,2025-06-25,21499.42,537.49,537.49,0.0,22574.4,accounts@apexfasteners.example
